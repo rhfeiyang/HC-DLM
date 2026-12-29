@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
+*.pyc
+# local data, runs and samples
+data/
+checkpoints/
+runs/
+out/
+*.jsonl

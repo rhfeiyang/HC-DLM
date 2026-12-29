@@ -1,0 +1,9 @@
+# Python >= 3.10. Tested with Python 3.10, torch 2.6.0 (CUDA 12.4),
+# transformers 5.4.0, safetensors 0.8, einops 0.8.2, numpy 2.2.6, datasets 3.6.0, huggingface_hub 1.8.0.
+torch>=2.4
+transformers>=4.40
+safetensors
+einops
+numpy
+huggingface_hub
+datasets        # prepare_data.py only
